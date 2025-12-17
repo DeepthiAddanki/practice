@@ -1,1 +1,1 @@
-print ("Deepthi")
+print ("deepthi")
